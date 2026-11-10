@@ -16,4 +16,4 @@ Social Explorer brings posts, news events and broadcasts into one database, scor
 
 **Research**. Built-in Jupyter notebooks, plus a visual workflow builder (early preview).
 
-**Share**. Publish a dataset as an open data package over the IPFS peer-to-peer network, where anyone with its ID can fetch it. Opt-in, and what you publish is public for good. [How sharing works](Guide-Data-sharing)
+**Share**. Give a collaborator, a reviewer or a journal one content ID for the dataset behind your findings, and anyone with it can fetch the same package. It travels as an open Frictionless Data Package (a plain CSV plus a schema) that opens in Python, R or Excel, and the ID always resolves to the same bytes, so a paper can cite exactly the version published and any change gives a new ID. Opt-in and admin-only, because what you publish to the IPFS network is public for good, and it stays reachable only while a node holds a copy. [How sharing works](Guide-Data-sharing)
