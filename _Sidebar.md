@@ -6,6 +6,7 @@
 - [Configuration](Guide-Configuration)
 - [Authentication and roles](Guide-Authentication)
 - [Deployment](Guide-Deployment)
+- [Data sharing over IPFS](Guide-Data-sharing)
 - [Try it with demo data](Guide-Demo-data)
 
 **Tutorials**

@@ -90,4 +90,5 @@ Jupyter, the WavePulse radio service and an Ollama container for local models. I
 
 - [Configuration](Guide-Configuration)
 - [Authentication and roles](Guide-Authentication)
+- [Data sharing over IPFS](Guide-Data-sharing) (optional, off by default)
 - [Architecture overview](Architecture-Overview)
